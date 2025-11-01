@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ /*  navber section start with CSS  */
+ .navber-container {
+    width: 100%;
+    height: 70px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 2px 4px black;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+ }
+.headre {
+    width: 1280px ;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+
+}
+ .logo {
+    width: 10%;
+    /* border: 1px solid red; */
+ }
+ .logo img {
+    width: 100%;
+
+ }
+ .menu ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    /* border: 1px solid red; */
+    padding: 8px 12px;
+ }
+ .menu li a {
+    text-decoration: none;
+    /* border: 1px solid red; */
+    font-weight: 500;
+    color: rgb(0, 0, 0);
+    padding: 8px 12px;
+    transition: background-color 2.7, color 2.7 ;
+    border-radius: 4px;
+ }
+ .menu li a:hover {
+    text-decoration:underline ;
+    background-color: green;
+    border-radius: 4px;
+    color: rgb(255, 255, 255);
+
+ }
+ .button-1 {
+    padding: 10px 20px 10px 20px;
+    /* border: 1px solid red; */
+    border-radius: 4px;
+    background-color: green;
+    text-decoration: none
+
+ }
+ .button-1 a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+ }
+.button-1:hover {
+    background-color: blue;
+    color: aliceblue;
+}
+
+ /*  navber section start with CSS  END */
+
+    /*  benar section starts with CSS */
+.benar-container {
+    width: 1280px;
+    /* border: 1px solid red; */
+    padding: 80px 0px 80px 0px;
+    margin: 80px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+   
+.benar-container-1 {
+    width: 70%;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.heading-1 h1 {
+    width: 100%;
+    color: green;
+    font-weight: 500;
+
+}
+.pera-1 p {
+    width: 100%;
+    color: rgb(132, 134, 136);
+    font-weight: 500;
+}
+
+
+.bennar-container-2 {
+    width: 30%;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    
+}
+.bennar-container-2 img {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+
+
+}
+.btn-12 {
+    padding: 10px 5px 10px 5px;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+    border-radius: 4px;
+    background-color: green;
+}
+.btn-12 a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+
+}
+.btn-12:hover {
+    background-color: rgb(3, 110, 3);
+}
+
+.list-1 {
+    display: flex;
+    width: 100%;
+    /* border: 1px solid red; */
+    gap: 20px;
+
+}
+.list-12 {
+    width: 50%;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#benar-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+    /* border: 1px solid red; */
+    font-weight: 500;
+}
+.review-1 {
+    width: 100%;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.review-13 {
+    width: 40%;
+    color: green;
+    font-weight: 550;
+}
+.review-12 {
+    width: 40%;
+}
+
+.button-2 {
+    width: 70%;
+    /* border: 1px solid red; */
+    display: flex;
+    gap: 20px;
+
+}
+.button-5  {
+    padding: 10px 15px 10px 15px ;
+    border: 1px solid red;
+    background-color: green;
+    border-radius: 4px;
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: 500;
+}
+.button-5:hover {
+  background-color: rgb(1, 100, 1);
+}
+.button4 {
+      padding: 10px 0px 10px 0px ;
+    border: 1px solid red;
+    background-color: green;
+    border-radius: 4px;
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* <!-- benar section starts with html  --> */
+
+/* কেন আমরাই সেরা  */
+.heading-10 {
+    width: 1280px;
+    /* border: 1px solid red; */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.title-12 h2 {
+    text-align: center;
+    font-weight: 550;
+    color: green;
+    font-size: 35px;
+
+}
+
+.review-12 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    /* border: 1px solid #ff0000; */
+
+
+}
+.image-00 img {
+    /* border: 1px solid red; */
+    display: flex;
+    margin: 0 auto;
+
+}
+.image-01 a {
+    color: black;
+    font-size: 30px;
+    font-weight: 500;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+
+}
+.image-02 p {
+  text-align: center;
+  color: green;
+  font-weight: 500;
+}
+.review-image {
+    width: 25%;
+    /* border: 1px solid red; */
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border-radius: 20px;
+    padding: 20px 5px 20px 5px;
+     background-color: aliceblue;
+    box-shadow: 0px 0px 4px black;
+
+}
+
+/* কেন আমরাই সেরা END */
